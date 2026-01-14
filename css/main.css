@@ -1,0 +1,88 @@
+/*** body styles ***/
+body {
+    background: 1200px;
+    background-color: #E8E8E8;
+}
+
+#vision-board {
+    width: 1200px;
+    height: 850px;
+    align-content: center;
+    margin: 50px auto;
+    overflow: auto;
+    background: url('../img/background.png');
+    text-transform: uppercase;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+}
+
+/*** block styles ***/
+.block {
+    /***outline: 1px dashed darkgreen;***/
+    float: left;
+    width: 400px;
+    box-sizing: border-box;
+}
+
+.small-block {
+    height: 210px;
+    padding: 20px 40px;
+}
+
+.large-block {
+    height: 430px;
+    padding: 70px 40px;
+}
+
+.center {
+    text-align: center;
+    font-weight: 700;
+}
+  
+.right {
+    text-align: right;
+    font-weight: 700;
+}
+
+.left {
+    text-align: left;
+    font-weight: 700;
+}
+
+strong {
+    font-size: 38px;
+    line-height: 38px;
+    text-transform: none;
+}
+
+.highlight {
+    background: #FFF44F;
+    font-size: 18px;
+    padding: 5px 15px;
+    font-weight:700;
+}
+
+.year {
+    font-size: 18px;
+    font-family: 'Permanent Marker', cursive;
+}
+
+.dark-bg {
+    background: #3B3B3B;
+    color: #FFFFFF;
+}
+
+.light-bg {
+    background: #FFFFFF;
+}
+
+.title {
+    font-size: 30px;
+    margin: 10px 0;
+    font-weight:700;
+}
+
+.top-padding {
+    padding-top: 40px;
+  }
+
